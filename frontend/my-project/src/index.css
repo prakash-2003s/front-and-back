@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-purple-700;
+ margin: 0;
+}
